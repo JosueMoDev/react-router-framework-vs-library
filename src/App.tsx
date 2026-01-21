@@ -1,12 +1,9 @@
-import ChatLayout from "./chat/layout/ChatLayout";
-import ChatPage from "./chat/layout/pages/ChatPage";
+import { AppRouter } from "./AppRouter";
 
 function App() {
   return (
     <>
-      <ChatLayout>
-        <ChatPage />
-      </ChatLayout>
+      <AppRouter />
     </>
   );
 }
